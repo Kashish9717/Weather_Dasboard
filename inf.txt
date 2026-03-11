@@ -1,0 +1,2 @@
+//after html css , we need api to update
+1. Open weather map
